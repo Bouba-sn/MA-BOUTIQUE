@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1753520567 source:c:\users\jooxsoft\desktop\maboutique\maboutique.c
+	<stdio.h>
+	<string.h>
+	"MaBoutique.h"
+
+1753492153 c:\users\jooxsoft\desktop\maboutique\maboutique.h
+
+1753520746 source:c:\users\jooxsoft\desktop\maboutique\main.c
+	<stdio.h>
+	<string.h>
+	"MaBoutique.h"
+	<stdlib.h>
+
